@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sunfolio · PDF Reader & Docs, private and offline</title>
-<meta name="description" content="Sunfolio reads PDF, Word, text files and images on your Android phone, with free PDF tools: scan, merge, split, compress, organize pages and lock with a password. No account, no upload.">
+<meta name="description" content="Sunfolio reads PDF, Word, text files and images on your Android phone or iPhone, with free PDF tools: scan, merge, split, compress, organize pages and lock with a password. No account, no upload.">
 <meta name="theme-color" content="#36A9F7">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,7 +57,9 @@
   .store { display: inline-flex; align-items: center; gap: 12px; background: var(--navy); color: #F3F8FD; border-radius: 999px;
            padding: 12px 22px 12px 16px; text-decoration: none; font-weight: 700; }
   .store small { display: block; font-weight: 500; font-size: 12px; opacity: .8; }
-  .store .play { width: 26px; height: 26px; }
+  .store .play, .store .apple { width: 26px; height: 26px; flex: none; }
+  .store .apple { width: 24px; margin-top: -3px; }
+  .store:focus-visible { outline: 3px solid var(--sky-strong); outline-offset: 3px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
           padding: 6px 12px; font-size: 14px; font-weight: 600; color: var(--ink2); }
@@ -284,10 +286,14 @@
       <h1>Every document on your phone, <em>open in a tap.</em></h1>
       <p class="lead">Sunfolio finds your PDF, Word, text files and images, opens them fast, and gives you free PDF tools. Everything happens on your phone: no account, no upload.</p>
       <div class="cta">
-        <span class="store" aria-label="Coming soon on Google Play">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.sunfolio.docs.pdf.app" aria-label="Get it on Google Play">
           <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path fill="#36A9F7" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FFC83D" d="m16.8 8.6-3.4 3.4-9.8-9.7 12.5 6.1z"/><path fill="#F3F8FD" d="M3.6 21.7 13.4 12l3.4 3.4z"/><path fill="#FFC83D" d="M20.4 10.5c.8.4.8 1.6 0 2l-3.6 2.9-3.4-3.4 3.4-3.4z" opacity=".7"/></svg>
-          <span><small>Coming soon on</small>Google Play</span>
-        </span>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
+        <a class="store" href="https://apps.apple.com/app/sunfolio-pdf-reader-scanner/id6830477184" aria-label="Download on the App Store">
+          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
       </div>
       <div class="chips" role="list">
         <span class="chip" role="listitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg>Free</span>
