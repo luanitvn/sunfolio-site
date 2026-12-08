@@ -6,6 +6,23 @@
 <title>Sunfolio · PDF Reader & Docs, private and offline</title>
 <meta name="description" content="Sunfolio reads PDF, Word, text files and images on your Android phone or iPhone, with free PDF tools: scan, merge, split, compress, organize pages and lock with a password. No account, no upload.">
 <meta name="theme-color" content="#36A9F7">
+<meta name="apple-itunes-app" content="app-id=6830477184">
+<link rel="canonical" href="https://luanitvn.github.io/sunfolio-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sunfolio">
+<meta property="og:title" content="Sunfolio · PDF Reader & Docs, private and offline">
+<meta property="og:description" content="Read PDF, Word, text files and images on Android and iPhone, with free PDF tools. No account, no upload. On Google Play and the App Store.">
+<meta property="og:url" content="https://luanitvn.github.io/sunfolio-site/">
+<script type="application/ld+json">
+[
+  {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Sunfolio", "operatingSystem": "Android 8.0+",
+   "applicationCategory": "BusinessApplication", "url": "https://play.google.com/store/apps/details?id=com.sunfolio.docs.pdf.app",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
+  {"@context": "https://schema.org", "@type": "MobileApplication", "name": "Sunfolio", "operatingSystem": "iOS 18+",
+   "applicationCategory": "BusinessApplication", "url": "https://apps.apple.com/app/sunfolio-pdf-reader-scanner/id6830477184",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+]
+</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -208,6 +225,16 @@
   summary::after { content: "+"; font: 700 22px/1 var(--sans); color: var(--sky-strong); transition: transform .2s var(--ease); }
   details[open] summary::after { transform: rotate(45deg); }
   details p { color: var(--ink2); padding: 0 0 18px; }
+  /* Get the app: closing band with both store badges */
+  .get { padding: 24px 0 72px; }
+  .get .card { background: var(--sky); color: #0A2540; border-radius: var(--r-lg); padding: 48px 44px; display: grid; gap: 14px; justify-items: start; }
+  .get h2 { font-size: clamp(30px, 4.2vw, 44px); }
+  .get p { font-size: 18px; max-width: 34em; }
+  .get .badges { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+  .get .store { background: var(--navy); color: #F3F8FD; }
+  .get .store:focus-visible { outline-color: #0A2540; }
+  @media (max-width: 560px) { .get .card { padding: 36px 24px; } }
+  nav.links a.get-link { color: var(--sky-strong); }
   footer { padding: 40px 0 56px; color: var(--ink3); font-size: 14px; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; justify-content: space-between; align-items: center; }
   footer nav { display: flex; gap: 20px; } footer a { color: var(--ink2); }
@@ -274,6 +301,7 @@
       <a class="opt" href="#tools">PDF tools</a>
       <a class="opt" href="#privacy">Privacy</a>
       <a href="#faq">FAQ</a>
+      <a class="get-link" href="#get">Get the app</a>
     </nav>
   </div>
 </header>
@@ -465,6 +493,26 @@
     <details><summary>Does a tool change my original file?</summary><p>Never. Each tool saves a new file (in Download/Sunfolio on Android, in the Sunfolio folder on iPhone), so your original stays as it was.</p></details>
     <details><summary>Which phones are supported?</summary><p>Android 8.0 and newer, and iPhone with iOS 18 or newer.</p></details>
     <details><summary>How do I contact you?</summary><p>Write to <a href="mailto:luan91.official@gmail.com">luan91.official@gmail.com</a>, or use Send feedback in the app's Settings.</p></details>
+  </div>
+</section>
+
+<section class="get" id="get">
+  <div class="wrap">
+    <div class="card reveal">
+      <p class="eyebrow" style="color:#0A2540">Free on Android and iPhone</p>
+      <h2>Get Sunfolio.</h2>
+      <p>Out now on Google Play and the App Store. No account, no upload, no ads in this version.</p>
+      <div class="badges">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.sunfolio.docs.pdf.app" aria-label="Get it on Google Play">
+          <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path fill="#36A9F7" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FFC83D" d="m16.8 8.6-3.4 3.4-9.8-9.7 12.5 6.1z"/><path fill="#F3F8FD" d="M3.6 21.7 13.4 12l3.4 3.4z"/><path fill="#FFC83D" d="M20.4 10.5c.8.4.8 1.6 0 2l-3.6 2.9-3.4-3.4 3.4-3.4z" opacity=".7"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
+        <a class="store" href="https://apps.apple.com/app/sunfolio-pdf-reader-scanner/id6830477184" aria-label="Download on the App Store">
+          <svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.960-1.040-2.040.027-3.910 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.090 1.013 1.454 2.208 3.090 3.792 3.039 1.520-.065 2.090-.987 3.935-.987 1.831 0 2.350.987 3.960.948 1.637-.026 2.676-1.480 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.220-4.857-.026-3.040 2.480-4.494 2.597-4.559-1.429-2.090-3.623-2.324-4.390-2.376-2-.156-3.675 1.090-4.610 1.090zM15.530 3.830c.843-1.012 1.400-2.427 1.245-3.830-1.207.052-2.662.805-3.532 1.818-.780.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 </main>
